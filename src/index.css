@@ -1,0 +1,148 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0F172A;
+  --bg-secondary: #1E293B;
+  --bg-tertiary: #334155;
+  --bg-quaternary: #475569;
+  --border: #475569;
+  --border-light: #64748B;
+  --text-primary: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-tertiary: #94A3B8;
+  --accent: #3B82F6;
+  --accent-hover: #2563EB;
+  --accent-light: #60A5FA;
+  --success: #10B981;
+  --warning: #F59E0B;
+  --error: #EF4444;
+}
+
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Background Colors */
+.bg-slate-950 { background-color: var(--bg-primary) !important; }
+.bg-slate-900 { background-color: var(--bg-secondary) !important; }
+.bg-slate-800 { background-color: var(--bg-tertiary) !important; }
+.bg-slate-700 { background-color: var(--bg-quaternary) !important; }
+
+.hover\:bg-slate-900:hover { background-color: var(--bg-secondary) !important; }
+.hover\:bg-slate-800:hover { background-color: var(--bg-tertiary) !important; }
+.hover\:bg-slate-700:hover { background-color: var(--bg-quaternary) !important; }
+
+.bg-slate-900\/50 { background-color: var(--bg-secondary) !important; opacity: 0.5; }
+.bg-slate-900\/30 { background-color: var(--bg-secondary) !important; opacity: 0.3; }
+.bg-slate-800\/50 { background-color: var(--bg-tertiary) !important; opacity: 0.5; }
+.bg-slate-800\/30 { background-color: var(--bg-tertiary) !important; opacity: 0.3; }
+
+/* Border Colors */
+.border-slate-800,
+.border-slate-700 { border-color: var(--border) !important; }
+.border-slate-600 { border-color: var(--border-light) !important; }
+
+.hover\:border-slate-700:hover,
+.hover\:border-slate-600:hover { border-color: var(--border-light) !important; }
+
+/* Text Colors */
+.text-slate-100,
+.text-slate-200 { color: var(--text-primary) !important; }
+
+.text-slate-300,
+.text-slate-400 { color: var(--text-secondary) !important; }
+
+.text-slate-500,
+.text-slate-600 { color: var(--text-tertiary) !important; }
+
+.hover\:text-slate-200:hover,
+.hover\:text-slate-300:hover { color: var(--text-primary) !important; }
+
+.hover\:text-slate-400:hover { color: var(--text-secondary) !important; }
+
+/* Accent Colors */
+.text-blue-400,
+.text-blue-500 { color: var(--accent) !important; }
+
+.bg-blue-500,
+.bg-blue-600 { background-color: var(--accent) !important; }
+
+.hover\:bg-blue-500:hover { background-color: var(--accent-hover) !important; }
+
+.border-blue-500 { border-color: var(--accent) !important; }
+
+.bg-blue-500\/10 { background-color: var(--accent) !important; opacity: 0.1; }
+.bg-blue-500\/20 { background-color: var(--accent) !important; opacity: 0.2; }
+
+/* Status Colors */
+.text-emerald-400,
+.bg-emerald-500 { color: var(--success); }
+.bg-emerald-500\/10 { background-color: var(--success); opacity: 0.1; }
+.border-emerald-500\/20 { border-color: var(--success); opacity: 0.2; }
+
+.text-amber-400,
+.bg-amber-500 { color: var(--warning); }
+.bg-amber-500\/10 { background-color: var(--warning); opacity: 0.1; }
+.border-amber-500\/20 { border-color: var(--warning); opacity: 0.2; }
+
+.text-rose-400,
+.bg-rose-500 { color: var(--error); }
+.bg-rose-500\/10 { background-color: var(--error); opacity: 0.1; }
+.border-rose-500\/20 { border-color: var(--error); opacity: 0.2; }
+
+/* Shadows */
+.shadow-blue-500\/20 {
+  box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.2) !important;
+}
+
+.shadow-glow {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Selection */
+::selection {
+  background-color: var(--accent);
+  color: var(--bg-primary);
+  opacity: 0.3;
+}
